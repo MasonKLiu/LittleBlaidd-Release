@@ -2,10 +2,11 @@
 
 # LittleBlaidd — Modular Live2D AI Desktop Pet User Manual
 
-> **Languages**: [繁體中文](./README.md) ｜ [简体中文](./README.zh-CN.md) ｜ **English** ｜ [日本語](./README.ja.md) ｜ [한국어](./README.ko.md)  
+> **Languages**: [繁體中文](./README.md) ｜ **English** ｜ [日本語](./README.ja.md)  
 > **Version**: `v0.6.2` ｜ **Platform**: Windows 10 / 11 (x64)  
 > A lightweight, modular desktop companion built with Tauri v2 + Rust + React + PixiJS, debuting with **Blaidd the Half-Wolf** (*Elden Ring*). Characters, modular accessories, AI models, and trained voice packs are 100% hot-swappable without code changes.
 
+> ⚠️ **Fan-work notice**: This is an unofficial, non-commercial fan creation based on *ELDEN RING*. It is not affiliated with, authorized, or endorsed by FromSoftware, Bandai Namco, or any other rights holder. The character "Blaidd" and related names and lore belong to their respective owners. This project is **completely free and has no commercial element whatsoever** (no sales, ads, in-app purchases, or paid sponsorships) and is for personal, non-commercial use only. Please do not use this app or its assets commercially. Rights holders with any concern may contact us via Issues and it will be addressed immediately.
 
 ## Download
 
