@@ -16,7 +16,7 @@
 | :--- | :--- |
 | `LittleBlaidd_x.x.x_x64-setup.exe` | Windows 10 / 11 安裝程式（已內建布萊澤角色） |
 | `blaidd.lbchar` | 布萊澤角色模組包（重新安裝或更新角色用） |
-| `*.lbvoice` | 布萊澤專屬聲音模型（選配，安裝方式見下方第 4 節） |
+| `blaidd-onnx-cpu-en.lbvoice` | 布萊澤英文聲音模型（選配，純 CPU 即可；安裝方式見第 4 節）。GPT-SoVITS 高還原聲音模型不公開散布。 |
 
 > 本儲存庫只提供安裝檔與使用說明，不含原始碼。
 

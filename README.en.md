@@ -15,7 +15,7 @@ Get the files from **[Releases](https://github.com/MasonKLiu/LittleBlaidd-Releas
 | :--- | :--- |
 | `LittleBlaidd_x.x.x_x64-setup.exe` | Windows 10 / 11 installer (Blaidd included) |
 | `blaidd.lbchar` | Blaidd character pack (reinstall / update the character) |
-| `*.lbvoice` | Optional Blaidd voice models (see the voice section below) |
+| `blaidd-onnx-cpu-en.lbvoice` | Optional English Blaidd voice (CPU-only; see the voice section below). The GPT-SoVITS voice pack is not publicly distributed. |
 
 > This repository only hosts installers and user guides — no source code.
 

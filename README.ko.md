@@ -13,7 +13,7 @@
 | :--- | :--- |
 | `LittleBlaidd_x.x.x_x64-setup.exe` | Windows 설치 프로그램 (블레이드 캐릭터 포함) |
 | `blaidd.lbchar` | 블레이드 캐릭터 팩 (재설치·업데이트용) |
-| `*.lbvoice` | 블레이드 전용 음성 모델 (선택) |
+| `blaidd-onnx-cpu-en.lbvoice` | 블레이드 영어 음성 모델 (선택, CPU 전용). GPT-SoVITS 음성 팩은 공개 배포하지 않습니다. |
 
 ## 빠른 시작
 

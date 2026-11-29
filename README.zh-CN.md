@@ -13,7 +13,7 @@
 | :--- | :--- |
 | `LittleBlaidd_x.x.x_x64-setup.exe` | Windows 安装程序（已内置布莱泽角色） |
 | `blaidd.lbchar` | 布莱泽角色模组包（重新安装或更新角色用） |
-| `*.lbvoice` | 布莱泽专属声音模型（可选） |
+| `blaidd-onnx-cpu-en.lbvoice` | 布莱泽英文声音模型（可选，纯 CPU 即可）。GPT-SoVITS 高还原声音模型不公开发布。 |
 
 ## 快速上手
 
